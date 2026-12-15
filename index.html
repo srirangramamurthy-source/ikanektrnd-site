@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iKanekt Research and Development</title>
+<meta name="claude:search" content="Corporate website for iKanekt Research and Development, a software product company. White pages with navy and orange and geometric illustrations of its two products: a group riding app shown as a phone with a live map, and an AI marketing assistant shown as a post awaiting approval. Includes how we work, about the company, email contact and legal links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--navy:#10265e;--orange:#f2600f;--teal:#12a594;--blue:#3d6cf2;--sky:#cfe0ff;--ice:#eef4ff;
+--paper:light-dark(#ffffff,#0b1430);--ink:light-dark(#10265e,#eaf0ff);--soft:light-dark(#4d5a78,#a8b5d6);--rule:light-dark(#dfe6f3,#22305a);--tint:light-dark(#eef4ff,#111d42);--shape:light-dark(#cfe0ff,#1c2c5e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 "Plus Jakarta Sans","Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;margin:0;letter-spacing:-.025em}
+p{margin:0}
+.in{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,20px)}
+svg{display:block;max-width:100%;height:auto}
+
+/* nav */
+.brand img{display:block;height:60px;width:auto}
+.logo-l{display:none!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo-c{display:none!important}:root:not([data-theme=light]) .logo-l{display:block!important}}
+:root[data-theme=dark] .logo-c{display:none!important}:root[data-theme=dark] .logo-l{display:block!important}
+footer .brand img{display:block!important}
+
+.bar{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--rule)}
+nav{display:flex;align-items:center;gap:36px;min-height:78px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand b{font-weight:800;font-size:20px;letter-spacing:-.03em}
+.brand small{display:block;font-size:11.5px;color:var(--soft);font-weight:600;margin-top:1px}
+nav a.l{text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}
+nav a.l:hover{color:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:8px;font-weight:700;font-size:15px;text-decoration:none;background:var(--orange);color:#fff;border:2px solid var(--orange)}
+.btn:hover{background:#d65308;border-color:#d65308}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--paper)}
+
+/* hero */
+.hero{padding-block:clamp(48px,7vw,96px) clamp(56px,7vw,104px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+h1{font-size:clamp(38px,4.6vw,60px);line-height:1.06;font-weight:800;letter-spacing:-.035em}
+.hero p{margin-top:24px;font-size:19px;color:var(--soft);max-width:31em}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.who span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--tint);font-weight:600;font-size:14px}
+.who i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+
+/* section heads */
+section{padding-block:clamp(64px,8vw,112px)}
+.sh{max-width:760px;margin-bottom:clamp(40px,5vw,72px)}
+.sh .k{display:block;color:var(--orange);font-weight:700;font-size:15px;margin-bottom:12px}
+h2{font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.03em}
+.sh p{margin-top:18px;color:var(--soft);font-size:18px}
+
+/* product rows */
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center;padding-block:clamp(32px,4vw,56px)}
+.prod.flip .art{order:2}
+.art{background:var(--tint);border-radius:28px;padding:clamp(20px,3vw,40px);aspect-ratio:5/4;display:grid;place-items:center;overflow:hidden}
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;background:var(--tint);margin-bottom:18px}
+.status i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+h3{font-size:clamp(26px,2.8vw,36px);line-height:1.15}
+.prod p{margin-top:16px;font-size:18px;color:var(--soft)}
+.feat{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.feat li{display:flex;gap:10px;align-items:flex-start;font-weight:600;font-size:15.5px;line-height:1.4}
+.feat svg{width:20px;height:20px;flex:none;margin-top:1px}
+.prod .btn{margin-top:30px}
+.more{margin-top:24px;text-align:center;color:var(--soft)}
+
+/* how we work */
+.how{background:var(--tint)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{background:var(--paper);border-radius:20px;padding:28px 24px 30px;position:relative}
+.step svg{width:56px;height:56px;margin-bottom:22px}
+.step h3{font-size:20px}
+.step p{margin-top:10px;color:var(--soft);font-size:15.5px}
+.step:not(:last-child)::after{content:"";position:absolute;top:56px;right:-20px;width:20px;height:2px;background:var(--orange)}
+
+/* company */
+.co{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.co .txt p{margin-top:18px;color:var(--soft);font-size:18px}
+.co .txt p:first-of-type{color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.stat{border:1px solid var(--rule);border-radius:20px;padding:24px}
+.stat b{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-weight:600;font-size:clamp(24px,2.6vw,32px);color:var(--ink)}
+.stat span{display:block;margin-top:6px;color:var(--soft);font-size:15px}
+.stat.wide{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 40px}
+.stat.wide div{min-width:12em}
+.stat.wide b{font-family:"Plus Jakarta Sans",sans-serif;font-size:17px;font-weight:700}
+
+.co.solo{grid-template-columns:minmax(0,760px)}
+/* footer */
+.end{background:var(--navy);color:#fff;padding-block:clamp(64px,8vw,104px)}
+.end .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:center}
+.end h2{color:#fff}
+.end p{margin-top:16px;color:#c9d5f5;font-size:18px;max-width:32em}
+.end .art2{justify-self:end;width:min(100%,360px)}
+footer{background:var(--navy);color:#c9d5f5;border-top:1px solid rgba(255,255,255,.14)}
+.cols{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:32px;padding-block:56px 40px}
+.cols h4{margin:0 0 14px;color:#fff;font-size:15px;font-weight:700}
+.cols a{display:block;text-decoration:none;padding:4px 0;font-size:15px}
+.cols a:hover{color:#fff}
+.cols p{font-size:15px;line-height:1.7}
+.cols .brand b{color:#fff}
+.legal{display:flex;flex-wrap:wrap;gap:8px 24px;padding-block:22px;border-top:1px solid rgba(255,255,255,.14);font-size:14px}
+.legal span{margin-right:auto}
+
+@media(prefers-reduced-motion:no-preference){
+  .ride{animation:ride 7s ease-in-out infinite alternate}
+  .ride.b{animation-duration:9s}.ride.c{animation-duration:8s;animation-delay:-3s}
+  @keyframes ride{from{transform:translate(0,0)}to{transform:translate(14px,-10px)}}
+}
+@media(max-width:960px){
+  .hero .in,.prod,.co,.end .in{grid-template-columns:minmax(0,1fr)}
+  .prod.flip .art{order:0}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .step::after{display:none}
+  .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .end .art2{justify-self:start}
+}
+@media(max-width:640px){
+  nav a.l{display:none}
+  .feat,.steps,.stats{grid-template-columns:minmax(0,1fr)}
+  .cols{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="in"><nav>
+  <a class="brand" href="#top" aria-label="iKanekt Research and Development, home"><img class="logo-c" src="ikanekt-logo.png" width="135" height="52" alt="iKanekt Research and Development"><img class="logo-l" src="ikanekt-logo-light.png" width="135" height="52" alt="iKanekt Research and Development"></a>
+  <a class="l" href="#products">Products</a>
+  <a class="l" href="#how">How we work</a>
+  <a class="l" href="#company">Company</a>
+  <a class="btn" href="mailto:srirang@ikanektrnd.com">Contact us</a>
+</nav></div></div>
+
+<header class="hero" id="top"><div class="in">
+  <div>
+    <h1>Software products, built from research to release</h1>
+    <p>We design and build our own products for the people who use them every day: motorcycle riders and small businesses.</p>
+    <div class="cta">
+      <a class="btn" href="#products">Explore our products</a>
+      <a class="btn line" href="mailto:srirang@ikanektrnd.com">Talk to us</a>
+    </div>
+    <div class="who">
+      <span style="--c:#f2600f"><i></i>Mobility</span>
+      <span style="--c:#3d6cf2"><i></i>Small business marketing</span>
+    </div>
+  </div>
+
+  <!-- hero illustration: three products connected -->
+  <svg viewBox="0 0 560 480" role="img" aria-label="Illustration of the two products: a group ride map and a marketing post awaiting approval, linked together">
+    <path d="M60 0h170a0 0 0 0 1 0 0v170A170 170 0 0 1 60 0z" fill="var(--shape)"/>
+    <path d="M560 300v180H380a180 180 0 0 1 180-180z" fill="var(--shape)"/>
+    <circle cx="470" cy="70" r="58" fill="#f2600f" opacity=".92"/>
+    <rect x="16" y="330" width="150" height="64" rx="32" fill="#10265e"/>
+    <!-- connection lines -->
+    <path d="M205 250 C 260 250, 290 240, 330 240" stroke="#10265e" stroke-width="2.5" fill="none" stroke-dasharray="6 7"/>
+    <!-- phone: Riderz -->
+    <g transform="translate(60 92)">
+      <rect width="150" height="290" rx="26" fill="#10265e"/>
+      <rect x="9" y="12" width="132" height="266" rx="18" fill="#fff"/>
+      <path d="M20 240 C 50 200, 40 150, 80 130 S 120 70, 130 40" stroke="#cfe0ff" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <path d="M20 240 C 50 200, 40 150, 80 130 S 120 70, 130 40" stroke="#f2600f" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+      <g class="ride"><circle cx="46" cy="190" r="13" fill="#f2600f"/><text x="46" y="195" font-size="11" font-weight="700" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans">SR</text></g>
+      <g class="ride b"><circle cx="82" cy="128" r="13" fill="#3d6cf2"/><text x="82" y="133" font-size="11" font-weight="700" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans">AK</text></g>
+      <g class="ride c"><circle cx="116" cy="72" r="13" fill="#12a594"/><text x="116" y="77" font-size="11" font-weight="700" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans">PR</text></g>
+      <rect x="22" y="248" width="106" height="20" rx="10" fill="#10265e"/>
+      <text x="75" y="262" font-size="10" font-weight="700" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans">3 riders</text>
+    </g>
+    <!-- post: MarketMind -->
+    <g transform="translate(330 170) scale(1.25)">
+      <rect width="170" height="150" rx="16" fill="#fff" stroke="#10265e" stroke-width="2.5"/>
+      <rect x="14" y="14" width="142" height="70" rx="10" fill="#3d6cf2"/>
+      <circle cx="124" cy="38" r="12" fill="#ffd2b8"/>
+      <path d="M14 84l42-34 30 22 22-14 48 26z" fill="#10265e" opacity=".85"/>
+      <rect x="14" y="96" width="100" height="8" rx="4" fill="#cfe0ff"/>
+      <rect x="14" y="116" width="70" height="22" rx="11" fill="#f2600f"/>
+      <text x="49" y="131" font-size="10.5" font-weight="700" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans">Approve</text>
+    </g>
+  </svg>
+</div></header>
+
+<main>
+<section id="products"><div class="in">
+  <div class="sh">
+    <span class="k">Products</span>
+    <h2>Products built for the people who use them</h2>
+    <p>We build every product in-house and release it when it's ready. Here is where each one stands today.</p>
+  </div>
+
+  <!-- Riderz -->
+  <article class="prod">
+    <div class="art">
+      <svg viewBox="0 0 520 416" role="img" aria-label="A phone showing a group ride on a map, with a call button and an SOS button">
+        <path d="M0 416V236a180 180 0 0 1 180 180z" fill="var(--shape)"/>
+        <circle cx="440" cy="80" r="64" fill="#f2600f" opacity=".9"/>
+        <rect x="372" y="300" width="132" height="58" rx="29" fill="#10265e"/>
+        <text x="438" y="335" font-size="17" font-weight="700" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans">Group call</text>
+        <g transform="translate(150 20)">
+          <rect width="200" height="376" rx="32" fill="#10265e"/>
+          <rect x="11" y="14" width="178" height="348" rx="22" fill="#fff"/>
+          <g stroke="#eef4ff" stroke-width="14" fill="none"><path d="M11 120h178"/><path d="M60 14v348"/><path d="M11 260h178"/><path d="M140 14v348"/></g>
+          <path d="M30 330 C 70 280, 50 220, 100 190 S 160 110, 170 50" stroke="#cfe0ff" stroke-width="14" fill="none" stroke-linecap="round"/>
+          <path d="M30 330 C 70 280, 50 220, 100 190 S 160 110, 170 50" stroke="#f2600f" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+          <g class="ride"><circle cx="58" cy="266" r="15" fill="#f2600f"/><text x="58" y="271" font-size="12" font-weight="700" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans">SR</text></g>
+          <g class="ride b"><circle cx="100" cy="190" r="15" fill="#3d6cf2"/><text x="100" y="195" font-size="12" font-weight="700" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans">AK</text></g>
+          <g class="ride c"><circle cx="146" cy="110" r="15" fill="#12a594"/><text x="146" y="115" font-size="12" font-weight="700" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans">PR</text></g>
+          <circle cx="160" cy="324" r="20" fill="#d92d20"/><text x="160" y="329" font-size="11" font-weight="800" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans">SOS</text>
+        </g>
+      </svg>
+    </div>
+    <div>
+      <span class="status" style="--c:#f2600f"><i></i>In testing, early access</span>
+      <h3>iKanekt Riderz</h3>
+      <p>The group ride app for motorcyclists. The group, the route and the conversation in one app, on Android and iPhone.</p>
+      <ul class="feat">
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#f2600f"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Live group map</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#f2600f"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>One-tap group calls through your helmet headset</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#f2600f"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Spoken turn-by-turn navigation</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#f2600f"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>SOS and crash detection</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#f2600f"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Women-only rides with verified hosts</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#f2600f"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Race mode lap timing</li>
+      </ul>
+      <a class="btn" href="https://ikanektriderz.com">Visit ikanektriderz.com</a>
+    </div>
+  </article>
+
+  <!-- MarketMind -->
+  <article class="prod flip">
+    <div class="art">
+      <svg viewBox="0 0 520 416" role="img" aria-label="A social media post with an image, waiting for approval, beside a growth chart">
+        <path d="M0 0h190A190 190 0 0 1 0 190z" fill="var(--shape)"/>
+        <circle cx="450" cy="340" r="56" fill="#f2600f" opacity=".9"/>
+        <g transform="translate(330 60)">
+          <rect width="160" height="150" rx="16" fill="#10265e"/>
+          <rect x="22" y="96" width="22" height="34" rx="4" fill="#cfe0ff"/>
+          <rect x="58" y="72" width="22" height="58" rx="4" fill="#cfe0ff"/>
+          <rect x="94" y="44" width="22" height="86" rx="4" fill="#3d6cf2"/>
+          <rect x="22" y="22" width="60" height="9" rx="4.5" fill="#fff"/>
+        </g>
+        <g transform="translate(90 70)">
+          <rect width="230" height="290" rx="18" fill="#fff" stroke="#10265e" stroke-width="2.5"/>
+          <circle cx="32" cy="32" r="14" fill="#3d6cf2"/>
+          <rect x="54" y="24" width="90" height="9" rx="4.5" fill="#10265e"/>
+          <rect x="16" y="60" width="198" height="120" rx="12" fill="#3d6cf2"/>
+          <circle cx="170" cy="92" r="16" fill="#ffd2b8"/>
+          <path d="M16 180l62-52 44 34 30-20 62 38z" fill="#10265e" opacity=".85"/>
+          <rect x="16" y="196" width="170" height="9" rx="4.5" fill="#cfe0ff"/>
+          <rect x="16" y="214" width="120" height="9" rx="4.5" fill="#cfe0ff"/>
+          <rect x="16" y="240" width="100" height="34" rx="17" fill="#f2600f"/>
+          <text x="66" y="262" font-size="14" font-weight="700" text-anchor="middle" fill="#fff" font-family="Plus Jakarta Sans">Approve</text>
+          <rect x="126" y="240" width="88" height="34" rx="17" fill="none" stroke="#10265e" stroke-width="2"/>
+          <text x="170" y="262" font-size="14" font-weight="700" text-anchor="middle" fill="#10265e" font-family="Plus Jakarta Sans">Edit</text>
+        </g>
+      </svg>
+    </div>
+    <div>
+      <span class="status" style="--c:#3d6cf2"><i></i>Coming soon</span>
+      <h3>MarketMind</h3>
+      <p>An AI marketing assistant for small businesses that want to do their own marketing.</p>
+      <ul class="feat">
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#3d6cf2"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>A marketing strategy from your business profile</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#3d6cf2"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Campaigns and posts drafted for you</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#3d6cf2"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Images made for each post</li>
+        <li><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#3d6cf2"/><path d="M6 10l3 3 5-6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Nothing goes out until you approve it</li>
+      </ul>
+      <p>Monthly and annual plans. Pricing will be announced at launch.</p>
+      <a class="btn line" href="mailto:srirang@ikanektrnd.com?subject=MarketMind%20waitlist">Join the waitlist</a>
+    </div>
+  </article>
+</div></section>
+
+<section class="how" id="how"><div class="in">
+  <div class="sh">
+    <span class="k">How we work</span>
+    <h2>One team, from the first question to the released product</h2>
+    <p>We don't hand work between agencies. The same people research the problem, design the product, build it and support it after release.</p>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#eef4ff"/><circle cx="25" cy="25" r="10" fill="none" stroke="#10265e" stroke-width="3.5"/><path d="M32 32l9 9" stroke="#f2600f" stroke-width="4" stroke-linecap="round"/></svg>
+      <h3>Research</h3>
+      <p>We start with the people who have the problem: riders and business owners.</p>
+    </div>
+    <div class="step">
+      <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#eef4ff"/><rect x="15" y="16" width="26" height="24" rx="4" fill="none" stroke="#10265e" stroke-width="3.5"/><path d="M15 24h26" stroke="#10265e" stroke-width="3.5"/><circle cx="35" cy="34" r="4" fill="#f2600f"/></svg>
+      <h3>Design</h3>
+      <p>We shape the product around how they actually work, and test it with them early.</p>
+    </div>
+    <div class="step">
+      <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#eef4ff"/><path d="M22 20l-8 8 8 8M34 20l8 8-8 8" stroke="#10265e" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 17l-4 22" stroke="#f2600f" stroke-width="3.5" stroke-linecap="round"/></svg>
+      <h3>Build</h3>
+      <p>We engineer it ourselves, for phones and the web.</p>
+    </div>
+    <div class="step">
+      <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#eef4ff"/><path d="M28 14c7 4 10 11 9 19l-9 6-9-6c-1-8 2-15 9-19z" fill="none" stroke="#10265e" stroke-width="3.5" stroke-linejoin="round"/><circle cx="28" cy="26" r="3.5" fill="#f2600f"/><path d="M24 41l4 4 4-4" stroke="#f2600f" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
+      <h3>Release</h3>
+      <p>We release when it's ready, then keep improving it from what users tell us.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="company"><div class="in co solo">
+  <div class="txt">
+    <div class="sh" style="margin-bottom:0">
+      <span class="k">Company</span>
+      <h2>A product company, end to end</h2>
+    </div>
+    <p>iKanekt Research and Development builds its own software, from the first piece of research to the released product and the support after it.</p>
+    <p>Our first product, iKanekt Riderz, is in testing with group motorcycle riders. Next is MarketMind, for small businesses that want to do their own marketing.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <div class="cols">
+    <div>
+      <a class="brand" href="#top" aria-label="iKanekt home" style="margin-bottom:16px"><img src="ikanekt-logo-light.png" width="135" height="52" alt="iKanekt Research and Development"></a>
+      <p>We design and build our own software products.</p><p style="margin-top:14px"><a href="mailto:srirang@ikanektrnd.com" style="display:inline;color:#fff;font-weight:600">srirang@ikanektrnd.com</a></p>
+    </div>
+    <div><h4>Products</h4><a href="https://ikanektriderz.com">iKanekt Riderz</a><a href="#products">MarketMind</a></div>
+    <div><h4>Company</h4><a href="#how">How we work</a><a href="#company">About us</a><a href="mailto:srirang@ikanektrnd.com">Contact</a></div>
+    <div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="refunds.html">Refund &amp; Cancellation</a></div>
+  </div>
+  <div class="legal"><span>© 2026 iKanekt Research and Development Pvt Ltd</span></div>
+</div></footer>
+</body>
+</html>
